@@ -1,2 +1,2 @@
-# PedidosValeMix
-Aplicativo Vale Mix Atacadista.
+# PedidosNobre
+Aplicativo Nobre Atacadista.
